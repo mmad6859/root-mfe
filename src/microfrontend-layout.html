@@ -1,0 +1,52 @@
+<single-spa-router>
+  <!--
+
+    This is the single-spa Layout Definition for your microfrontends.
+    See https://single-spa.js.org/docs/layout-definition/ for more information.
+
+  -->
+
+  <!-- Example layouts you might find helpful:
+
+  <nav>
+    <application name="@org/navbar"></application>
+  </nav>
+  <route path="settings">
+    <application name="@org/settings"></application>
+  </route>
+  -->
+  <!-- Persistent Navbar across all routes -->
+
+  <main>
+    <!-- Login page -->
+    <route path="login">
+      <application name="@eComApp/login-mfe"></application>
+    </route>
+
+    <!-- Home page with navbar and home content -->
+
+    <route path="/home">
+      <application name="@eComApp/navbar-mfe"></application>
+      <application name="@eComApp/home-mfe"></application> 
+      <application name="@eComApp/cart-mfe"></application>
+    </route>
+    <route path="/dashboard">
+      <application name="@eComApp/navbar-mfe"></application>
+      <application name="@eComApp/supDashboard-mfe"></application>
+    </route>
+    <route path="/data-portal">
+      <application name="@eComApp/navbar-mfe"></application>
+      <application name="@eComApp/dataPortal-mfe"></application>
+    </route>
+    <route path="/shop">
+      <application name="@eComApp/navbar-mfe"></application>
+      <application name="@eComApp/shop-mfe"></application>
+      <application name="@eComApp/cart-mfe"></application>
+    </route>
+    <route path="/orders">
+      <application name="@eComApp/navbar-mfe"></application>
+      <application name="@eComApp/order-mfe"></application>
+      <application name="@eComApp/cart-mfe"></application>
+    </route>
+  </main>
+</single-spa-router>
